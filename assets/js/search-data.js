@@ -52,6 +52,11 @@ ninja.data = [{
           description: "Surveying green stormwater systems to understand patterns in performance across seasons, sites, and maintenance conditions.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_real_world_performance/";
+            },},{id: "projects-testing-nature-based-and-nature-inspired-designs-to-reduce-compound-flood-risk",
+          title: 'Testing Nature-Based and Nature-Inspired Designs to Reduce Compound Flood Risk',
+          description: "Evaluating stormwater designs where heavy rainfall and high coastal water levels coincide.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_cathleen_stone_island/";
             },},{
         id: 'social-email',
         title: 'email',
